@@ -1,5 +1,3 @@
-# Keybinds
-
 Most software I've chosen can be keyboard driven. This is a reference and a cheatsheet for both user-specific keybinds or global ones that I have trouble remembering.
 
 ## bash
